@@ -1,0 +1,112 @@
+/* Zera as margens padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Evita que bordas quebrem o layout */
+    font-family: Arial, sans-serif; /* Define uma fonte limpa */
+}
+
+/* Estilo do corpo do site */
+body {
+    background-color: #121212; /* Fundo bem escuro, quase preto */
+    color: #ffffff; /* Texto branco */
+    text-align: center; /* Centraliza todos os textos soltos */
+}
+
+/* Estilo do cabeçalho com o nome da hamburgueria */
+.cabecalho {
+    background-color: #000000;
+    padding: 40px 20px;
+    border-bottom: 3px solid #FF8C00; /* Uma linha laranja para dar destaque */
+}
+
+.cabecalho h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Cor chamativa para títulos (Laranja Apetitoso) */
+.titulo-destaque {
+    color: #FF8C00; 
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+/* Container que segura o cardápio e os links */
+.conteudo-principal {
+    max-width: 800px; /* Evita que o site fique muito largo no computador */
+    margin: 0 auto; /* Centraliza o container na tela */
+    padding: 40px 20px;
+}
+
+/* Estilo de cada item do cardápio */
+.item-cardapio {
+    background-color: #1e1e1e; /* Um cinza bem escuro para destacar do fundo */
+    border-radius: 10px; /* Bordas arredondadas */
+    padding: 20px;
+    margin-bottom: 20px; /* Espaço entre um lanche e outro */
+    text-align: left; /* Alinha o texto do lanche à esquerda */
+    border-left: 5px solid #FF8C00; /* Detalhe visual na esquerda */
+}
+
+.item-cardapio h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+    color: #FF8C00;
+}
+
+.item-cardapio p {
+    font-size: 16px;
+    color: #cccccc; /* Cinza claro para não cansar a leitura */
+    margin-bottom: 12px;
+}
+
+.preco {
+    font-size: 20px;
+    font-weight: bold;
+    color: #4CAF50; /* Verde para destacar o valor */
+}
+
+/* --- ESTILOS DOS BOTÕES E LINKS --- */
+.links-uteis {
+    margin-top: 50px;
+}
+
+.apresentacao__links {
+    display: flex;
+    flex-direction: column; /* Coloca um botão embaixo do outro */
+    gap: 16px; 
+    align-items: center; /* Centraliza os botões */
+}
+
+.apresentacao__links__botao {
+    background-color: #333333; 
+    color: white; 
+    padding: 16px 24px; 
+    text-decoration: none; 
+    border-radius: 8px; 
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s; 
+    width: 100%; /* Faz o botão ocupar bastante espaço na tela */
+    max-width: 300px; /* Mas não deixa ficar gigante no PC */
+}
+
+/* Botão principal de pedir ganha uma cor especial */
+.botao-destaque {
+    background-color: #FF8C00;
+    color: #000;
+}
+
+.apresentacao__links__botao:hover {
+    background-color: #ffffff; 
+    color: #000000;
+}
+
+/* Estilo do rodapé */
+footer {
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #666666;
+}
